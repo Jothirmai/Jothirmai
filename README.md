@@ -4,7 +4,9 @@
 
 Former backend engineering intern at Razorpay, with experience in KYC workflows using Go and Kafka. I'm interested in building reliable systems, debugging difficult edge cases, and making software more measurable and resilient.
 
-Currently exploring **2027 graduate backend / software engineering opportunities in India**.
+**Open to work — 2027 Graduate | Backend / Software Engineering | India**
+
+📩 **Contact:** [jothirmaikarri@gmail.com](mailto:jothirmaikarri@gmail.com)
 
 ## Featured engineering projects
 
