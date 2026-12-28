@@ -28,7 +28,7 @@ Selected contributions and bug investigations. Each link points to the upstream 
 | Upstream PR | Problem addressed | Evidence |
 | --- | --- | --- |
 | [Razorpay Go #159](https://github.com/razorpay/razorpay-go/pull/159) | Truncated HTTP success responses could be treated as successful | 6/6 regression scenarios passing; 600 repeated cases |
-| [Razorpay Go #160](https://github.com/razorpay/razorpay-go/pull/160) | JSON serialization errors were ignored in write requests | 9/9 regression scenarios passing; 900 repeated cases; net +9 production lines |
+| [Razorpay Go #160](https://github.com/razorpay/razorpay-go/pull/160) | JSON serialization errors were ignored in write requests | 9/9 regression scenarios passing; 900 repeated cases; net +9 production lines; CI review feedback addressed |
 | [Zomato Predixy exporter #4](https://github.com/Zomato/predixy_exporter/pull/4) | Overflow observations omitted from latency histogram totals | Synthetic count corrected from 1 to 3; 3/3 regression scenarios passing |
 | [Blinkit pyautomaxprocs #2](https://github.com/grofers/pyautomaxprocs/pull/2) | cgroup v2 CPU quotas and visible ancestor limits were ignored | 10/10 regression fixtures; 33/33 full-suite tests |
 
@@ -36,7 +36,7 @@ Selected contributions and bug investigations. Each link points to the upstream 
 
 | Upstream issue | Investigation |
 | --- | --- |
-| [Stripe Go #2519](https://github.com/stripe/stripe-go/issues/2519) | V2 pagination error path could panic; 5/5 regression scenarios passed with proposed fix. |
+| [Stripe Go #2519](https://github.com/stripe/stripe-go/issues/2519) | V2 pagination error path could panic; 5/5 regression scenarios passed. [Tested patch branch](https://github.com/Jothirmai/stripe-go/tree/jothirmai/v2-pagination-errors). |
 | [Databricks SQL Go #651](https://github.com/databricks/databricks-sql-go/issues/651) | CloudFetch download buffer allocation; 52–58% fewer allocated bytes/op in local synthetic benchmarks across 1–20 MiB payloads. |
 | [Rubrik Polaris Go SDK #479](https://github.com/rubrikinc/rubrik-polaris-sdk-for-go/issues/479) | Token-refresh waiters ignored context cancellation; 20/20 canceled waiters returned before a stalled refresh completed with proposed fix. |
 
