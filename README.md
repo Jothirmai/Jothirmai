@@ -37,7 +37,7 @@ The benchmark uses controlled local-registry fixtures; the configured workflows 
 
 I investigate, reproduce, implement and test changes across infrastructure, SDKs, networking, data processing and reliability. Each link leads directly to the upstream PR and its discussion.
 
-**As of 30 Dec 2026:** 36 upstream PRs (34 code contributions and 2 documentation/listing proposals), including **one merged upstream PR**. The five PRs in my own repositories/forks are listed separately below. Open does not mean accepted or merged. Performance figures are scoped to the synthetic/local workloads documented in the linked PRs; they are not production savings estimates. Contributions were AI-assisted, with regression evidence and limitations documented for review.
+**As of 30 Dec 2026:** 34 upstream code PRs, including **one merged upstream PR**. Open does not mean accepted or merged. Performance figures are scoped to the synthetic/local workloads documented in the linked PRs; they are not production savings estimates. Contributions were AI-assisted, with regression evidence and limitations documented for review.
 
 ### Upstream code contributions
 
@@ -77,23 +77,6 @@ I investigate, reproduce, implement and test changes across infrastructure, SDKs
 | [paypal/agent-toolkit #131](https://github.com/paypal/agent-toolkit/pull/131) | Reuse OAuth access tokens until expiry | Open | 100 → 1 token requests sequentially; 32 → 1 concurrently (mocked) |
 | [paypal/agent-toolkit #132](https://github.com/paypal/agent-toolkit/pull/132) | Bound OAuth and API connect/read timeouts | Open | Configurable positive timeouts; isolated delayed-response tests |
 | [Netflix/spectator-py #122](https://github.com/Netflix/spectator-py/pull/122) | Preserve metric lines in oversized buffered UDP payloads | Open | 6/6 regressions; 164 local tests passed (Unix socket tests excluded) |
-
-### Binwake ecosystem listing proposals
-
-| Repository / PR | Contribution | Status | Evidence |
-| --- | --- | --- | --- |
-| [opencontainers/image-spec #1355](https://github.com/opencontainers/image-spec/pull/1355) | Propose listing Binwake as an OCI image implementation | Open | Documentation/listing proposal; not an accepted integration |
-| [veggiemonk/awesome-docker #1710](https://github.com/veggiemonk/awesome-docker/pull/1710) | Propose listing Binwake under container image testing | Open | Documentation/listing proposal; not an accepted listing |
-
-### Own-project and fork-validation PRs
-
-| Repository / PR | Contribution | Status | Evidence |
-| --- | --- | --- | --- |
-| [Jothirmai/binwake #1](https://github.com/Jothirmai/binwake/pull/1) | Binwake v2 dependency, GNU ABI, shell and platform validation | **Merged** | Merged into own project |
-| [Jothirmai/binwake #2](https://github.com/Jothirmai/binwake/pull/2) | Startup compatibility contracts and deployment gates | **Merged** | Merged into own project |
-| [Jothirmai/binwake #3](https://github.com/Jothirmai/binwake/pull/3) | Release v2.1.0 deployment-aware startup compatibility | **Merged** | Merged into own project |
-| [Jothirmai/causalml #1](https://github.com/Jothirmai/causalml/pull/1) | CI-only validation: signed int64 matching overflow | Open | Fork-only validation for upstream #1405 |
-| [Jothirmai/causalml #2](https://github.com/Jothirmai/causalml/pull/2) | CI-only validation: replacement matching memory optimization | **Merged** | Fork-only validation for upstream #1404 |
 
 [View all authored pull requests](https://github.com/pulls?q=is%3Apr+author%3AJothirmai)
 
