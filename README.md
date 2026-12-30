@@ -93,7 +93,7 @@ I investigate, reproduce, implement and test changes across infrastructure, SDKs
 | [Jothirmai/binwake #2](https://github.com/Jothirmai/binwake/pull/2) | Startup compatibility contracts and deployment gates | **Merged** | Merged into own project |
 | [Jothirmai/binwake #3](https://github.com/Jothirmai/binwake/pull/3) | Release v2.1.0 deployment-aware startup compatibility | **Merged** | Merged into own project |
 | [Jothirmai/causalml #1](https://github.com/Jothirmai/causalml/pull/1) | CI-only validation: signed int64 matching overflow | Open | Fork-only validation for upstream #1405 |
-| [Jothirmai/causalml #2](https://github.com/Jothirmai/causalml/pull/2) | CI-only validation: replacement matching memory optimization | Open | Fork-only validation for upstream #1404 |
+| [Jothirmai/causalml #2](https://github.com/Jothirmai/causalml/pull/2) | CI-only validation: replacement matching memory optimization | **Merged** | Fork-only validation for upstream #1404 |
 
 [View all authored pull requests](https://github.com/pulls?q=is%3Apr+author%3AJothirmai)
 
