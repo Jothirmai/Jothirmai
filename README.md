@@ -37,14 +37,14 @@ The benchmark uses controlled local-registry fixtures; the configured workflows 
 
 I investigate, reproduce, implement and test changes across infrastructure, SDKs, networking, data processing and reliability. Each link leads directly to the upstream PR and its discussion.
 
-**As of 30 Dec 2026:** 34 upstream code PRs, including **one merged upstream PR**. Open does not mean accepted or merged. Performance figures are scoped to the synthetic/local workloads documented in the linked PRs; they are not production savings estimates. Contributions were AI-assisted, with regression evidence and limitations documented for review.
+**As of 31 Dec 2026:** 34 upstream code PRs, including **two merged upstream PRs** (Uber CausalML #1404 and #1405). Open does not mean accepted or merged. Performance figures are scoped to the synthetic/local workloads documented in the linked PRs; they are not production savings estimates. Contributions were AI-assisted, with regression evidence and limitations documented for review.
 
 ### Upstream code contributions
 
 | Repository / PR | Contribution | Status | Evidence |
 | --- | --- | --- | --- |
 | [uber/causalml #1404](https://github.com/uber/causalml/pull/1404) | Avoid repeated feature-matrix copies during replacement matching | **Merged** | 30.9–32.1% lower median runtime; 24.7–36.0% lower peak RSS |
-| [uber/causalml #1405](https://github.com/uber/causalml/pull/1405) | Prevent signed int64 overflow in nearest-neighbor matching | Open | 14/14 fork CI checks passed; upstream PR open |
+| [uber/causalml #1405](https://github.com/uber/causalml/pull/1405) | Prevent signed int64 overflow in nearest-neighbor matching | **Merged** | Approved by maintainer; exact signed/nullable int64 distance regression fix; 14/14 fork CI checks passed |
 | [uber/h3-py #527](https://github.com/uber/h3-py/pull/527) | Reduce intermediate allocations in GeoJSON conversion | Open | 27.4% lower conversion time and 46.9% lower additional peak RSS on largest polygon |
 | [uber/h3-py #528](https://github.com/uber/h3-py/pull/528) | Reduce string cell collection decoding overhead | Open | 45.0% lower decode time; peak RSS 112.75 → 81.46 MiB |
 | [uber-go/zap #1638](https://github.com/uber-go/zap/pull/1638) | Avoid temporary allocations in binary JSON field encoding | Open | 2 → 0 allocations/op for nonempty tested fields; 4 KiB: 6,881 → 2,700 ns/op |
@@ -85,8 +85,8 @@ I investigate, reproduce, implement and test changes across infrastructure, SDKs
 | Upstream issue | Investigation |
 | --- | --- |
 | [Datadog Tare #24](https://github.com/DataDog/tare/issues/24) | Maintainer acknowledged a startup architecture validation gap and intends to address it after the code freeze. No Binwake adoption claimed. |
-| [Uber CausalML #1367](https://github.com/uber/causalml/issues/1367) | Reproduced replacement-matching memory overhead; corresponding PR #1404 merged. |
-| [Uber CausalML #1365](https://github.com/uber/causalml/issues/1365) | Reproduced signed int64 overflow; corresponding upstream PR #1405 open. |
+| [Uber CausalML #1367](https://github.com/uber/causalml/issues/1367) | Reproduced replacement-matching memory overhead; corresponding PR #1404 merged and issue closed. |
+| [Uber CausalML #1365](https://github.com/uber/causalml/issues/1365) | Reproduced signed int64 overflow; corresponding upstream PR #1405 merged and issue closed. |
 | [Databricks SQL Go #651](https://github.com/databricks/databricks-sql-go/issues/651) | Investigated CloudFetch allocation overhead; corresponding upstream PR #652 open. |
 | [Stripe Go #2519](https://github.com/stripe/stripe-go/issues/2519) | Reproduced a pagination error-path panic; [locally tested proposal](https://github.com/Jothirmai/stripe-go/tree/jothirmai/v2-pagination-errors). |
 | [Rubrik Polaris Go SDK #479](https://github.com/rubrikinc/rubrik-polaris-sdk-for-go/issues/479) | Investigated token-refresh waiters ignoring cancellation; locally tested proposal. |
